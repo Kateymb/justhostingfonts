@@ -1,0 +1,13 @@
+@font-face {
+  font-family: 'Tan Meringue';
+  /* Update the URLs below to match the exact filenames and paths of your hosted font files */
+  src: url('TanMeringue-Regular.woff2') format('woff2'),
+       url('TanMeringue-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Example usage: apply Tan Meringue to headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Tan Meringue', serif;
+}
